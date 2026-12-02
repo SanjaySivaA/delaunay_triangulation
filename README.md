@@ -1,5 +1,12 @@
 # Delaunay Triangulation
 
+## Possible benchmarks
+
+1. [PBBS](https://cmuparlay.github.io/pbbsbench/benchmarks/delaunayTriangulation.html)
+2. 
+
+
+## Build and Run
 Run from the repository root on a CUDA machine (A30: `sm_80`). On a Slurm cluster, first get a GPU node:
 
 ```bash
