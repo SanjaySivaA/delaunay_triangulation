@@ -123,3 +123,6 @@ cat "$HOME/pbbs-results/timings.csv"
 ```
 
 The script runs each PBBS input five times. Results and triangle files are in `~/pbbs-results`.
+
+
+![Output of a sample run](assets/delaunay_gpu.png)
